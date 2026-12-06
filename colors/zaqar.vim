@@ -1,5 +1,5 @@
 " zaqar.vim — personal scheme, molokai-based
-runtime colors/molokai.vim
+runtime colors/ornicar.vim
 let g:colors_name = "zaqar"
 
 " personal tweaks
