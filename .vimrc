@@ -33,7 +33,7 @@ set incsearch                     " Highlight matches as you type.
 set hlsearch                      " Highlight matches.
 
 set wrap                          " Turn on line wrapping.
-set scrolloff=3                   " Show 3 lines of context around the cursor.
+set scrolloff=5                   " Show 3 lines of context around the cursor.
 
 set title                         " Set the terminal's title
 
@@ -89,7 +89,7 @@ inoremap <C-P> <ESC>:call PhpDocSingle()<CR>i
 nnoremap <C-P> :call PhpDocSingle()<CR>
 vnoremap <C-P> :call PhpDocRange()<CR>
 let g:pdv_cfg_Author = "Zaqar Hakobyan <zaqarstandoff@gmail.com>"
-let g:pdv_cfg_License = "MIT {@link http://www.opensource.org/licenses/lgpl-3.0.html}"
+let g:pdv_cfg_License = "MIT {@link http://opensource.org/licenses/mit-license.html}"
 
 " TagList
 let Tlist_Show_One_File = 1
@@ -114,10 +114,22 @@ map <leader>tm :tabmove
 map <Leader>t :FuzzyFinderTextMate<Enter>
 map <Leader>n :NERDTree<Enter>
 
-" YAML
-
-au BufNewFile,BufRead *.yaml, *.yml so ~/.vim/syntax/yaml.vim
-
 " FuzzyFinder
 let g:fuzzy_ceiling = 20000
-let g:fuzzy_matching_limit = 50
+let g:fuzzy_matching_limit = 20
+map <Leader>t :FuzzyFinderTextMate<Enter>
+map <Leader>tr :FuzzyFinderTextMateRefreshFiles<Enter>
+
+" Tabs
+map <leader>tt :tabnew<cr>
+map <leader>te :tabedit
+map <leader>tc :tabclose<cr>
+map <leader>to :tabonly<cr>
+map <leader>tn :tabnext<cr>
+map <leader>tp :tabprevious<cr>
+map <leader>tf :tabfirst<cr>
+map <leader>tl :tablast<cr>
+map <leader>tm :tabmove
+
+" Nerd Tree
+map <Leader>n :NERDTree<Enter>
